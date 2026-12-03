@@ -1,7 +1,6 @@
 {
- "generatedAt": "2026-12-02T03:04:50.196Z",
+ "generatedAt": "2026-12-03T07:50:34.900Z",
  "bonuses": {
-  "raidhour20261202": [],
   "gigantamax-inteleon-max-battle-day-2026": [
    {
     "text": "Max Particle collection limit increased to 1,600",
@@ -129,7 +128,24 @@
   "mega-skarmory-in-mega-raids-december-2026": [],
   "raidhour20261223": [],
   "hatch-day-december-2026": [],
-  "winter-holiday-2026": [],
+  "winter-holiday-2026": [
+   {
+    "text": "1/2 Egg Hatch Distance when Eggs are placed in an Incubator during the event",
+    "paid": false
+   },
+   {
+    "text": "GO Pass Deluxe: 2× Stardust from opening Gifts",
+    "paid": false
+   },
+   {
+    "text": "1.5× XP from Raid Battles",
+    "paid": false
+   },
+   {
+    "text": "GO Pass Deluxe: One additional free Raid Pass per day from spinning Gym Photo Discs",
+    "paid": false
+   }
+  ],
   "max-mondays-2026-12-28": [],
   "gbl-daydream-destinations_master-league-mega-edition_holiday-cup-great-league-edition": [],
   "lugia-in-5-star-raid-battles-december-2026": [],
@@ -145,6 +161,7 @@
   "super-mega-raid-day-january-2027": [],
   "gbl-daydream-destinations_great-league-mega-edition_fighting-cup-great-league-edition": [],
   "pokemon-x-adidas-2026": [],
+  "january-communityday2027": [],
   "choose-your-path-daydream-destinations-2027-01-12": [],
   "gbl-daydream-destinations_ultra-league-mega-edition_jungle-cup-great-league-edition": [],
   "season-25-daydream-destinations": [
