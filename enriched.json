@@ -1,9 +1,6 @@
 {
- "generatedAt": "2026-12-15T14:10:15.822Z",
+ "generatedAt": "2026-12-16T08:42:44.649Z",
  "bonuses": {
-  "gbl-daydream-destinations_great-league-mega-edition_mountain-cup-great-league-edition": [],
-  "mega-gengar-in-mega-raids-december-2026": [],
-  "pokemon-champions-celebration-5-star-raid-battles-december-2026": [],
   "raidhour20261216": [],
   "minior-showers-geminids-2026": [
    {
@@ -100,12 +97,14 @@
     "paid": false
    }
   ],
+  "holiday-gift-timed-research": [],
   "max-mondays-2026-12-28": [],
   "gbl-daydream-destinations_master-league-mega-edition_holiday-cup-great-league-edition": [],
   "lugia-in-5-star-raid-battles-december-2026": [],
   "mega-glalie-in-mega-raids-december-2026": [],
   "raidhour20261230": [],
   "duolingo-timed-research-2026": [],
+  "earn-xp-every-day": [],
   "new-years-2027": [
    {
     "text": "Increased chance to encounter Shiny Abra",
@@ -120,20 +119,57 @@
     "paid": false
    }
   ],
+  "max-mondays-2027-01-04": [],
   "gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-edition_master-league-mega-edition-split-2": [],
   "shadow-dialga-in-shadow-raids-december-2026": [],
   "mega-falinks-in-mega-raids-december-2026": [],
   "tornadus-thundurus-landorus-therian-formes-in-5-star-raid-battles-december-2026": [],
+  "raidhour20270106": [],
   "super-mega-raid-day-january-2027": [],
+  "winter-marathon-warming-up-2027": [
+   {
+    "text": "Boosted Shiny odds for Machop and Scraggy",
+    "paid": false
+   },
+   {
+    "text": "2× XP for spinning PokéStops with the free GO Pass",
+    "paid": false
+   },
+   {
+    "text": "3× XP for spinning PokéStops with GO Pass Deluxe",
+    "paid": false
+   },
+   {
+    "text": "½ Egg Hatch Distance for Eggs incubated during the event with the free GO Pass",
+    "paid": false
+   },
+   {
+    "text": "¼ Egg Hatch Distance for Eggs incubated during the event with GO Pass Deluxe",
+    "paid": false
+   }
+  ],
+  "max-mondays-2027-01-11": [],
   "gbl-daydream-destinations_great-league-mega-edition_fighting-cup-great-league-edition": [],
+  "mega-latios-in-mega-raids-january-2027": [],
+  "raidhour20270113": [],
   "pokemon-x-adidas-2026": [],
-  "january-communityday2027": [],
   "choose-your-path-daydream-destinations-2027-01-12": [],
+  "max-mondays-2027-01-18": [],
   "gbl-daydream-destinations_ultra-league-mega-edition_jungle-cup-great-league-edition": [],
+  "mega-latias-in-mega-raids-january-2027": [],
+  "raidhour20270120": [],
   "max-battle-day-january-2027": [],
+  "gone-fishing-2027": [],
+  "max-mondays-2027-01-25": [],
   "gbl-daydream-destinations_master-league-mega-edition_master-league": [],
+  "mega-mawile-in-mega-raids-january-2027": [],
+  "raikou-entei-suicune-in-5-star-raid-battles-january-2027": [],
+  "raidhour20270127": [],
   "choose-your-path-daydream-destinations-2027-01-26": [],
   "gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-edition_master-league-mega-edition-split-3": [],
+  "shadow-palkia-in-shadow-raids-january-2027": [],
+  "mega-steelix-in-mega-raids-january-2027": [],
+  "reshiram-in-5-star-raid-battles-january-2027": [],
   "season-25-daydream-destinations": [
    {
     "text": "Increased XP from going up a Friendship level",
@@ -289,32 +325,32 @@
    "summary": "Raid Day"
   },
   {
-   "title": "Great League: Mega Edition, Ultra League: Mega Edition, and Master League: Mega Edition | Daydream Destinations",
-   "link": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-edition_master-league-mega-edition-split-3/",
-   "image": "https://cdn.leekduck.com/assets/img/events/gobattle-greatleague-key.jpg",
-   "date": "2027-01-26T21:00:00.000Z",
-   "summary": "GO Battle League"
+   "title": "Stunky Spotlight Hour",
+   "link": "https://leekduck.com/events/pokemonspotlighthour2027-01-28/",
+   "image": "https://cdn.leekduck.com/assets/img/events/pokemonspotlighthour.jpg",
+   "date": "2027-01-28T18:00:00.000",
+   "summary": "Pokémon Spotlight Hour"
   },
   {
-   "title": "Choose Your Path: Daydream Destinations (January 26, 2027)",
-   "link": "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-01-26/",
-   "image": "https://cdn.leekduck.com/assets/img/events/choose-your-path-daydream-destinations-2026.jpg",
-   "date": "2027-01-26T10:00:00.000",
-   "summary": "Choose Your Path"
+   "title": "Reshiram Raid Hour",
+   "link": "https://leekduck.com/events/raidhour20270127/",
+   "image": "https://cdn.leekduck.com/assets/img/events/raidhour.jpg",
+   "date": "2027-01-27T18:00:00.000",
+   "summary": "Raid Hour"
   },
   {
-   "title": "Max Battle Day",
-   "link": "https://leekduck.com/events/max-battle-day-january-2027/",
-   "image": "https://cdn.leekduck.com/assets/img/events/events-default-img.jpg",
-   "date": "2027-01-23T14:00:00.000",
-   "summary": "Max Battles"
+   "title": "Mega Steelix in Mega Raids",
+   "link": "https://leekduck.com/events/mega-steelix-in-mega-raids-january-2027/",
+   "image": "https://cdn.leekduck.com/assets/img/events/mega-default.jpg",
+   "date": "2027-01-27T06:00:00.000",
+   "summary": "Raid Battles"
   },
   {
-   "title": "Master League: Mega Edition and Master League | Daydream Destinations",
-   "link": "https://leekduck.com/events/gbl-daydream-destinations_master-league-mega-edition_master-league/",
-   "image": "https://cdn.leekduck.com/assets/img/events/gobattleleague-master-key.jpg",
-   "date": "2027-01-19T21:00:00.000Z",
-   "summary": "GO Battle League"
+   "title": "Reshiram in 5-star Raid Battles",
+   "link": "https://leekduck.com/events/reshiram-in-5-star-raid-battles-january-2027/",
+   "image": "https://cdn.leekduck.com/assets/img/events/reshiram.jpg",
+   "date": "2027-01-27T06:00:00.000",
+   "summary": "Raid Battles"
   }
  ]
 }
