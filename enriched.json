@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T13:28:56.849Z",
+ "generatedAt": "2026-12-17T22:15:40.813Z",
  "bonuses": {
   "clone-special-raid-day-2026": [
    {
@@ -114,7 +114,40 @@
   "mega-falinks-in-mega-raids-december-2026": [],
   "tornadus-thundurus-landorus-therian-formes-in-5-star-raid-battles-december-2026": [],
   "raidhour20270106": [],
-  "super-mega-raid-day-january-2027": [],
+  "froslass-super-mega-raid-day-2027": [
+   {
+    "text": "Remote Raid limit increased to 20 from Friday, January 8, at 4:00 p.m. to Saturday, January 9, 2027, at 8:00 p.m. PST",
+    "paid": false
+   },
+   {
+    "text": "Receive up to six free Raid Passes from spinning Gym Photo Discs",
+    "paid": false
+   },
+   {
+    "text": "Froslass caught from Super Mega Raids will have Mega Level 1 unlocked",
+    "paid": false
+   },
+   {
+    "text": "Increased chance of encountering Shiny Froslass from Super Mega Raids",
+    "paid": false
+   },
+   {
+    "text": "Receive up to 14 Raid Passes from spinning Gym Photo Discs",
+    "paid": true
+   },
+   {
+    "text": "Increased chance to get Rare Candy XL from Raid Battles",
+    "paid": true
+   },
+   {
+    "text": "An additional 5,000 XP from Super Mega Raids",
+    "paid": true
+   },
+   {
+    "text": "An additional 5,000 Stardust from Super Mega Raids",
+    "paid": true
+   }
+  ],
   "winter-marathon-warming-up-2027": [
    {
     "text": "Boosted Shiny odds for Machop and Scraggy",
