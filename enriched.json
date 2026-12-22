@@ -1,21 +1,6 @@
 {
- "generatedAt": "2026-12-21T15:48:51.126Z",
+ "generatedAt": "2026-12-22T00:49:18.227Z",
  "bonuses": {
-  "choose-your-path-daydream-destinations-2026-12-15": [
-   {
-    "text": "Explore (Hatch) — 1/2 Egg Hatch Distance",
-    "paid": false
-   },
-   {
-    "text": "Catch (Candy) — Additional Candy for catching Pokémon with Nice Throws or better",
-    "paid": false
-   },
-   {
-    "text": "Battle (Team GO Rocket) — Extra Mysterious Components from Team GO Rocket Grunts",
-    "paid": false
-   }
-  ],
-  "max-mondays-2026-12-21": [],
   "gbl-daydream-destinations_ultra-league-mega-edition_holiday-cup-great-league-edition": [],
   "ho-oh-in-5-star-raid-battles-december-2026": [],
   "mega-skarmory-in-mega-raids-december-2026": [],
@@ -188,7 +173,48 @@
   "gbl-daydream-destinations_ultra-league-mega-edition_jungle-cup-great-league-edition": [],
   "mega-latias-in-mega-raids-january-2027": [],
   "raidhour20270120": [],
-  "max-battle-day-january-2027": [],
+  "gigantamax-toxtricity-max-battle-day-2027": [
+   {
+    "text": "Max Particle collection limit increased to 1,600",
+    "paid": false
+   },
+   {
+    "text": "All Power Spots will host Gigantamax Battles",
+    "paid": false
+   },
+   {
+    "text": "Power Spots will refresh more frequently",
+    "paid": false
+   },
+   {
+    "text": "Additional Power Spots will be active",
+    "paid": false
+   },
+   {
+    "text": "8× Max Particles from Power Spots",
+    "paid": false
+   },
+   {
+    "text": "Up to three Special Trades for the day",
+    "paid": false
+   },
+   {
+    "text": "From January 22 at 4:00 p.m. to January 23 at 8:00 p.m. PST (GMT −8), the daily Remote Raid limit will increase from 10 to 20",
+    "paid": false
+   },
+   {
+    "text": "2× Max Particles from exploring*",
+    "paid": false
+   },
+   {
+    "text": "1/4 Adventuring distance to receive Max Particles**",
+    "paid": false
+   },
+   {
+    "text": "2× XP from Max Battles",
+    "paid": false
+   }
+  ],
   "gone-fishing-2027": [
    {
     "text": "Rainy Lure Modules activated during the event will last twice as long",
