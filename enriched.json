@@ -1,28 +1,6 @@
 {
- "generatedAt": "2026-12-26T13:28:08.283Z",
+ "generatedAt": "2026-12-26T22:05:14.691Z",
  "bonuses": {
-  "chingling-hatch-day-2026": [
-   {
-    "text": "2× Candy from hatching Eggs*",
-    "paid": false
-   },
-   {
-    "text": "1/2 Egg Hatch Distance*",
-    "paid": false
-   },
-   {
-    "text": "Increased chance of hatching Shiny Chingling",
-    "paid": false
-   },
-   {
-    "text": "Increased chance of receiving 2 km Eggs from spinning PokéStops",
-    "paid": false
-   },
-   {
-    "text": "1/4 Egg Hatch Distance*",
-    "paid": false
-   }
-  ],
   "winter-holiday-2026": [
    {
     "text": "1/2 Egg Hatch Distance when Eggs are placed in an Incubator during the event",
@@ -238,6 +216,7 @@
   "reshiram-in-5-star-raid-battles-january-2027": [],
   "february-communityday2027": [],
   "gbl-daydream-destinations_great-league-mega-edition_master-league": [],
+  "gbl-daydream-destinations_ultra-league-mega-edition_love-cup-great-league-edition_2027-go-euic-cup": [],
   "season-25-daydream-destinations": [
    {
     "text": "Increased XP from going up a Friendship level",
